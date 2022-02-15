@@ -1,5 +1,5 @@
 * Project Summary
-    We are tasked with creating a game called acquire. We are given minimal specification to implement and a set of tools to implement them. The goal of this project is to mimic a team environment commonly found in industry. Our team will self-assign roles and manage ourselves based on the strict timeline of the project.
+  - We are tasked with creating a game called acquire. We are given minimal specification to implement and a set of tools to implement them. The goal of this project is to mimic a team environment commonly found in industry. Our team will self-assign roles and manage ourselves based on the strict timeline of the project.
 
 * Team Roles:
   - Team Leader: Baylor McElroy
