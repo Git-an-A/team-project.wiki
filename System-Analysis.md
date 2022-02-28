@@ -27,8 +27,8 @@
 <li>Tiles must be played on their marked location</li>
 <li>Players start with 6 tiles</li>
 <li>Stocks can only be bought from active corporations</li>
-<li><li>Founders bonus is given on corporation creation</li>
-<li>Only 7 corporations can exits</li>
+<li>Founders bonus is given on corporation creation</li>
+<li>Only 7 corporations can exist</li>
 <li>During merge, merging tile does not add to the size of either corporation</li>
 <li>If the corporations are the same size the merge maker decides the surviving corporation</li>
 <li>In multiple merges the largest corporation survives and are dealt with from largest to smallest</li>
