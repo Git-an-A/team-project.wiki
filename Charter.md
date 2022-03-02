@@ -1,7 +1,7 @@
-###Project Summary
+### Project Summary
   We are tasked with creating a game called acquire. We are given minimal specification to implement and a set of tools to implement them. The goal of this project is to mimic a team environment commonly found in industry. Our team will self-assign roles and manage ourselves based on the strict timeline of the project.
 
-###Team Roles:
+### Team Roles:
   - Team Leader: Baylor McElroy
   - Git: Brendan Berti
   - Design: Baylor McElroy
@@ -12,7 +12,7 @@
   - Requirement: Tori Weir
   - Build: Tori Weir
 
-###Communication Methods:
+### Communication Methods:
   - Will hold meetings through discord or in person
   - Will hold meeting Tuesday, Thursday (at least 2 times a week)
   - Set reminders, and plan in advance if we need to miss
