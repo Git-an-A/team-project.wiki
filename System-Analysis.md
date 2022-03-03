@@ -1,3 +1,6 @@
+
+![](https://github.com/Git-an-A/team-project/blob/main/docs/wiki-images/Git%20An%20A%20-%20Use%20Case%20Diagram.png)
+
 | Use Cases: Banker |
 |-------------------|
 | * Start Game      |
