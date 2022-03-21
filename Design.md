@@ -59,6 +59,7 @@
 
 
 <h1>UI Design</h1>
+
 ![](https://github.com/Git-an-A/team-project/blob/main/docs/wiki-images/Aquire%20UI%201.png)
 
 ![](https://github.com/Git-an-A/team-project/blob/main/docs/wiki-images/Aquire%20UI%202.png)
