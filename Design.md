@@ -57,6 +57,16 @@
 
 <h1>Design Patterns</h1>
 
+<p>The design principles and patterns that can be used to improve this design of the system as it stands could be using the Iterator Pattern, DRY Principle, Facade, and the Singleton.<br>
+
+<p>The Iterator Pattern will help traverse the collection that is implemented in the system. It will also be useful when going through and recieving the Stocks, Players, and Tiles.<br>
+
+<p>The DRY Principle will help stop us from repeating the same code in multiple spots. This will clean up redundant functions and be more clearer when looking at the code.<br>
+
+<p>The Facade, “Game”  will help unify the other methods so the Players cannot directly interact with the subsystem.<br>
+
+<p>The Singleton will help with the classes not being changed from outside the interface, which will be the “Controller.”<br>
+
 
 <h1>UI Design</h1>
 
