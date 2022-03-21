@@ -51,8 +51,10 @@
 ![](https://github.com/Git-an-A/team-project/blob/main/docs/wiki-images/Aquire%20UI%204.png)
 
 <h2>UI Design Principles:</h2>
-* Mimics the real-life play board with a complete grid.
-*	Tactile response from selection of tiles. (Only shown when placed)
-*	Uses a minimal design with only necessary colors for indicating variation among types such as corporations.
-*	Error prevention is included by only providing strictly necessary and clear options for actions.
-*	Help will be added in the menu option.
+<ul>
+<li>Mimics the real-life play board with a complete grid.</li>
+<li>Tactile response from selection of tiles. (Only shown when placed)</li>
+<li>Uses a minimal design with only necessary colors for indicating variation among types such as corporations.</li>
+<li>Error prevention is included by only providing strictly necessary and clear options for actions.</li>
+<li>Help will be added in the menu option.</li>
+</ol>
